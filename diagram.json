@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "author": "Alexandru Luchianov",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0.6, "left": -3.6, "attrs": {} },
+    { "type": "wokwi-ili9341", "id": "lcd1", "top": -392.8, "left": 76.5, "attrs": {} },
+    {
+      "type": "wokwi-analog-joystick",
+      "id": "joystick1",
+      "top": -298.2,
+      "left": 351,
+      "attrs": { "bounce": "0" }
+    }
+  ],
+  "connections": [
+    [ "lcd1:VCC", "uno:5V", "red", [ "v9.6", "h-192", "v326.4", "h220.8" ] ],
+    [ "lcd1:GND", "uno:GND.2", "black", [ "v19.2", "h-192", "v297.6", "h220.8", "v9.6" ] ],
+    [ "lcd1:CS", "uno:10", "green", [ "v0" ] ],
+    [ "lcd1:D/C", "uno:9", "green", [ "v19.2", "h-9.6" ] ],
+    [ "lcd1:MOSI", "uno:11", "green", [ "v28.8", "h-38.41" ] ],
+    [ "lcd1:SCK", "uno:13", "green", [ "v38.4", "h-67.21" ] ],
+    [ "lcd1:LED", "uno:5V", "green", [ "v19.2", "h211.19", "v316.8", "h-249.6" ] ],
+    [ "lcd1:MISO", "uno:12", "green", [ "v19.2", "h-67.21" ] ],
+    [ "joystick1:VCC", "uno:5V", "red", [ "v38.4", "h-297.6" ] ],
+    [ "joystick1:VERT", "uno:A0", "green", [ "v28.8", "h-259.2" ] ],
+    [ "joystick1:HORZ", "uno:A1", "green", [ "v28.8", "h-259.2" ] ],
+    [ "joystick1:GND", "uno:GND.3", "black", [ "v38.4", "h-316.8" ] ],
+    [ "joystick1:SEL", "uno:0", "green", [ "v57.6", "h-84.1" ] ]
+  ],
+  "dependencies": {}
+}
